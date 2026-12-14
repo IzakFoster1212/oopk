@@ -1,0 +1,7 @@
+@"
+*.exe
+*.out
+*.o
+*.obj
+report.txt
+"@ | Out-File -FilePath .gitignore -Encoding utf8
